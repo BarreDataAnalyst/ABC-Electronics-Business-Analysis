@@ -1,0 +1,33 @@
+ABC Electronic-Business Performance Analysis
+
+Project Overview
+This project analyzes sales and profit data for ABC Electronic using Microsoft Excel.
+
+Tools Used
+. Microsft Excel
+. Excel Fornulas
+. Data Analysis 
+. Data Visualization
+. KPI Dashboard
+
+Project Tasks
+.Organized sales data
+.Analyzed total sales, cost, and profit
+.Compared product performance.
+.Analyzed regional performance.
+. Created four charts and a KPI dashboard.
+
+Key Results
+a. Total sales: Ksh 28,600
+b. Total cost: Ksh 18,960
+c. Total profit: Ksh 9,640
+d. Average profit: Ksh 964
+e. Best performing product by profit phone.
+f. Best performing region by profit Nairobi.
+
+Project Files
+. Excel Analysis Workbook
+. Dashboard PDF
+
+Project Outcome
+created a business performance dashboard to suport data-driven decision-making.
